@@ -20,7 +20,8 @@ ones become requests you approve on your phone with a passkey.
 **Try it (testnet):** [fosay-labs.github.io/fosay-app](https://fosay-labs.github.io/fosay-app/) ·
 **Contracts:** [`fosay-labs/fosay-contract`](https://github.com/fosay-labs/fosay-contract) ·
 **Docs:** [fosay-labs.github.io/fosay-app/docs](https://fosay-labs.github.io/fosay-app/docs/) ·
-**Hosting:** [`docs/HOSTING.md`](docs/HOSTING.md)
+**Hosting:** [`docs/HOSTING.md`](docs/HOSTING.md) ·
+**Agent integration (no MCP):** [`docs/AGENT_INTEGRATION.md`](docs/AGENT_INTEGRATION.md)
 
 ## See it in action
 
@@ -115,6 +116,11 @@ Use it from an MCP client (Claude Desktop / Claude Code `mcpServers` entry):
 ```
 
 The agent key stays in `~/.fosay/agent.key` on the agent's machine; tools never return it.
+
+Use it from your own Node code instead of the CLI or MCP — pairing a key, `fosayFetch`,
+handling an `approval_requested` result and polling the request to its terminal status, with
+a runnable script: [`docs/AGENT_INTEGRATION.md`](docs/AGENT_INTEGRATION.md) and
+[`examples/node-agent/`](examples/node-agent/).
 
 ## Tests
 

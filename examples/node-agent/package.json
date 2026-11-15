@@ -1,0 +1,17 @@
+{
+  "name": "@fosay/example-node-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runnable Node agent example: pair a key, pay x402 with fosayFetch, wait for the owner's answer.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fosay/agent": "workspace:*",
+    "@fosay/sdk": "workspace:*",
+    "tsx": "4.23.15"
+  }
+}
